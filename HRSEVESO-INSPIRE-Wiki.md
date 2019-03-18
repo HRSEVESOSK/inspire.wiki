@@ -6,4 +6,5 @@ This document aims to provide the short description of the proces transforming t
 1. For the input there has been used the shapefile with the Seveso establishments, downloaded from the Seveso download service ([http://pproo.azo.hr/geoserver/bifisic/ows?VERSION=2.0.0](http://pproo.azo.hr/geoserver/bifisic/ows?VERSION=2.0.0))
 2. For the transformation process [Hale studio](https://www.wetransform.to/products/halestudio/) tool has been used.
 3. Based on the [Hale studio mapping file](https://github.com/HRSEVESOSK/inspire/blob/master/hale_mapping_hr_establishments_project.hale) the new [hr_inspire_establishements.gml](https://github.com/HRSEVESOSK/inspire/blob/master/hr_inspire_establishements.gml) file has been generated.
+4. In order to support publishing the transformed data also via INSPIRE download service GeoServer (App-Schema Datastore configuration) xml file has been prepared. Example of the implementation is available via this [XML instance](http://klimeto.com:28081/ows?service=WFS&version=2.0&request=GetFeature&typeNames=pf:ProductionFacility&outputFormat=gml32&count=2000).
 
